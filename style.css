@@ -1,3 +1,6 @@
-body {
-  background-color: aqua;
+.searchSvg,
+.bellSvg,
+.homeSvg {
+  height: 20px;
+  width: 20px;
 }
