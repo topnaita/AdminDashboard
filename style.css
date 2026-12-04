@@ -1,6 +1,50 @@
+body,
+html {
+  height: 100%;
+  margin: 0;
+}
+
 .searchSvg,
 .bellSvg,
 .homeSvg {
   height: 20px;
   width: 20px;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  grid-template-rows: repeat(4, 1fr);
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.sideBar {
+  background-color: #4ca7ff;
+  display: grid;
+  grid-column: 1/1;
+  grid-row: 1/5;
+}
+.header {
+  display: grid;
+  grid-column: 2/3;
+  background-color: antiquewhite;
+}
+
+.sideBar > p {
+  font-size: 18px;
+  font-family: sans-serif;
+  color: white;
+}
+.inputSearch {
+  grid-column: 1/2;
+}
+.inputSearch > input {
+  width: 400px;
+}
+
+.upButtons {
+  grid-column: 2/3;
+}
+.nameMorgan {
+  grid-column: 2/2;
 }
