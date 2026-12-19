@@ -54,16 +54,28 @@ html {
 
 /* SIDE BAR  */
 
+@font-face {
+  font-family: my-cool-font;
+  src: url(/troika/troika.otf);
+}
 .sideBar {
+  display: grid;
+  align-content: flex-start;
   background-color: #4ca7ff;
   display: grid;
-
+  justify-content: center;
   grid-row: 1/3;
 }
 
-.sideBar > p {
+.menuSection {
   font-size: 18px;
-  font-family: sans-serif;
+  font-family: my-cool-font;
+  color: white;
+  gap: 10px;
+}
+.settingSection {
+  font-size: 18px;
+  font-family: my-cool-font;
   color: white;
   gap: 10px;
 }
