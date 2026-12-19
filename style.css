@@ -20,13 +20,15 @@ html {
 /* HEADER SECTION */
 .header {
   display: grid;
-  /* grid-row: 1/1; */
   grid-column: 2/4;
-  background-color: antiquewhite;
-  /* height: 200px; */
+  background-color: white;
+  position: relative;
+  box-shadow: 1px 6px 9px 1px #888888;
+  /* z-index: 10; */
 }
 .inputSearch {
   grid-column: 1/2;
+  background-color: gr;
 }
 .searchSvg,
 .bellSvg,
@@ -42,6 +44,10 @@ html {
 }
 .inputSearch > input {
   width: 400px;
+  background-color: hsl(0, 0%, 90%);
+  border-radius: 10px;
+  padding: 5px;
+  margin: 5px;
 }
 
 /* END HEADER SECTION */
@@ -51,7 +57,7 @@ html {
 .sideBar {
   background-color: #4ca7ff;
   display: grid;
-  /* grid-column: 1/2; */
+
   grid-row: 1/3;
 }
 
@@ -81,7 +87,7 @@ html {
   border-radius: 10px;
   border-left: 15px solid yellowgreen;
   margin: 10px;
-  /* width: 400px; */
+  box-shadow: 1px 6px 9px 1px #888888;
 }
 
 .rightCards {
@@ -91,6 +97,7 @@ html {
   border-left: 15px solid yellowgreen;
   margin: 10px;
   width: 250px;
+  box-shadow: 1px 6px 9px 1px #888888;
 }
 .cardContainerRight {
   display: grid;
